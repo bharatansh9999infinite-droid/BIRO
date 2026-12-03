@@ -4,6 +4,7 @@ import logo from "../assets/BIRO.png";
 import biologyVideo from "../assets/Biology.mp4";
 import originVideo from "../assets/Origin.mp4";
 
+
 /* =========================================================
    BIRO CENTRAL VIDEO PORTAL
    Science: Biology first, Origin second
@@ -13,7 +14,7 @@ const SUBJECTS_DATABASE = [
   {
     id: "science",
     title: "Science Core",
-    stats: "PDFs: 0, Videos: 2, Tests: 0",
+    stats: "PDFs: 1, Videos: 3, Tests: 0",
     icon: "🔬",
     videosList: [
       {
