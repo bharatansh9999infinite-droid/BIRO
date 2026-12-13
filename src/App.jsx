@@ -102,7 +102,7 @@ function App() {
 <Route path="/notes-vault" element={<NotesVault />} />
 <Route path="/videos" element={<Videos />} />
 <Route
-  path="/images-documents"
+  path="/images-document"
   element={<ImagesDocument />}
 />
 
