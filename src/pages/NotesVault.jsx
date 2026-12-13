@@ -142,6 +142,7 @@ function NotesVault() {
       file: chemistryPDF,
     },
   ];
+  
 
   return (
     <section className="notes-vault-container">
