@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import logo from "../assets/BIRO.png";
 
 import biologyPDF from "../assets/biology_core_notes.pdf";
-//import chemistryPDF from "../assets/chemistry_core_notes.pdf";
+import chemistryPDF from "../assets/chemistry_core_notes.pdf";
 import sciencePDF1 from "../assets/up-board-class10-science-paper-1.pdf";
 import sciencePDF2 from "../assets/up-board-class10-science-paper-2.pdf";
 import sciencePDF3 from "../assets/up-board-class10-science-paper-3.pdf";
@@ -128,9 +128,21 @@ function NotesVault() {
       fileName: "biology_core_notes.pdf",
       file: biologyPDF,
     },
-    
+    {
+      id: "chemistry-notes",
+      subjectName: "Class 10th Chemistry chapter-1",
+      title: "Class 10th  Chemistry chapter-1",
+      subtitle: "Handwritten Modules",
+      description:
+        "Class 10th Chemistry chapter-1 Handwritten Modules with detailed diagrams, important concepts, and exam-oriented notes.",
+      metaLabel: "CAPACITY STORAGE SIZE:",
+      metaValue: "4.8 MB",
+      fileSize: "4.8 MB",
+      fileName: "chemistry_core_notes.pdf",
+      file: chemistryPDF,
+    },
   ];
-
+  
 
   return (
     <section className="notes-vault-container">
