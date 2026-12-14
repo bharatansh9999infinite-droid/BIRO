@@ -1,11 +1,11 @@
 import React from "react";
 // 1. बैकग्राउंड इमेज का इम्पोर्ट
-import founderBg from "../assets/founder.png"; 
+import founderBg from "../assets/Founder.png"; 
 
 // 2. फाउंडर्स की असली तस्वीरों का इम्पोर्ट (आपके बताए नामों के अनुसार)
 import anshPhoto from "../assets/Ansh.png";
-import pranjalPhoto from "../assets/Pranjal.png";
-import singhPhoto from "../assets/Singh.png";
+//import pranjalPhoto from "../assets/Pranjal.png";
+//import singhPhoto from "../assets/Singh.png";
 
 function Founder() {
   return (
@@ -206,12 +206,12 @@ function Founder() {
 
       <div className="founder-content-wrapper">
         <div className="founder-header">
-          <h1>Founder & Co-Founders</h1>
-          <p>
-            Meet the visionary leadership behind BIRO (Bharat Innovation &
-            Research Organization), committed to advancing scientific research,
+          {/* <h1>                  Founder of BIRO (BHARATANSH INTERNATIONAL RESEARCH ORGANIZATION)</h1> */}
+          {/* <p>
+            Meet the visionary leadership behind BIRO (BHARATANSH INTERNATIONAL &
+            ), committed to advancing scientific research,
             artificial intelligence, innovation, and global collaboration.
-          </p>
+          </p> */}
         </div>
 
         <div className="founder-container">
@@ -224,51 +224,17 @@ function Founder() {
             />
             <div className="founder-info-block">
               <span className="badge founder">Founder & CEO</span>
-              <h2>Dr. Ansh Upadhyay</h2>
-              <h4>Founder of BIRO</h4>
+              <h2>Dr.R Ansh Upadhyay</h2>
+              <h4>Founder of BIRO(BHARATANSH INTERNATIONAL RESEARCH ORGANIZATION)</h4>
               <p>
                 Visionary founder of BIRO with the mission of creating a global
                 AI-powered research ecosystem that connects researchers,
-                innovators, students, and scientists worldwide.
+                innovators, students, and scientists worldwide.Driven by a profound vision to create a world centered on empathy, equality, and global unity, Dr. R. Ansh Upadhyay conceptualized the BHARATANSH COMMUNITY not merely as an organization, but as a revolutionary public service movement. Born out of a deep-seated observation of societal divides, economic hardships, and the erosion of cultural values, the idea struck him through rigorous self-reflection, philosophical exploration, and an intense desire to uplift the underprivileged. As a dedicated student navigating the complex worlds of high-level science, mathematics, and profound human psychology, Dr. Ansh realized that true advancement lies at the intersection of root-level knowledge and unconditional public service. The spark for Bharatansh came from a realization that modern progress often isolates individuals; thus, he envisioned a platform to bridge these gaps by empowering youth, fostering social harmony, and providing free technological and educational resources to those silenced by poverty. Our absolute mission is to ignite international cooperation, restore environmental balance, dismantle systemic inequalities, and unite humanity into a single, cohesive global family where knowledge serves as the ultimate tool for liberation.
               </p>
             </div>
           </div>
 
-{/* कार्ड 2: Dr. Ansh Singh Rajput (Singh.png) */}
-          <div className="founder-card">
-            <img
-              src={singhPhoto}
-              alt="Dr. Ansh Singh Rajput"
-            />
-            <div className="founder-info-block">
-              <span className="badge cofounder">Co-Founder</span>
-              <h2>Dr. Ansh Singh Rajput</h2>
-              <h4>Technology & Platform Development</h4>
-              <p>
-                Focused on technology, digital transformation,
-                and platform development to build a modern ecosystem
-                for researchers and innovators around the world.
-              </p>
-            </div>
-          </div>
 
-          {/* कार्ड 3: Dr. Pranjal Tiwari (Pranjal.png) */}
-          <div className="founder-card">
-            <img
-              src={pranjalPhoto}
-              alt="Dr. Pranjal Tiwari"
-            />
-            <div className="founder-info-block">
-              <span className="badge cofounder">Co-Founder</span>
-              <h2>Dr. Pranjal Tiwari</h2>
-              <h4>Research & Innovation</h4>
-              <p>
-                Dedicated to strengthening scientific collaboration,
-                research development, and innovation initiatives within BIRO,
-                helping shape the future of global research.
-              </p>
-            </div>
-          </div>
 
           
         </div>
