@@ -4,8 +4,8 @@ import founderBg from "../assets/Founder.png";
 
 // 2. फाउंडर्स की असली तस्वीरों का इम्पोर्ट (आपके बताए नामों के अनुसार)
 import anshPhoto from "../assets/Ansh.png";
-//import pranjalPhoto from "../assets/Pranjal.png";
-//import singhPhoto from "../assets/Singh.png";
+import pranjalPhoto from "../assets/Pranjal.png";
+import singhPhoto from "../assets/Singh.png";
 
 function Founder() {
   return (
